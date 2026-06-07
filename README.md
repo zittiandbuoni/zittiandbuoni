@@ -8,7 +8,7 @@ IT Consultant / Side-Project Builder 🗼 Tokyo, Japan
 
 ### 🚀 最近のプロジェクト
 - 🍽 [Slack Calorie Tracker](https://github.com/zittiandbuoni/slack-calorie-tracker) — Slack上でカロリーを記録できるBot
-- 🔮 [Shindan.me](https://github.com/zittiandbuoni/shindan-me) — 「やってみたくなる」診断コンテンツに特化した診断ツールサイト
+- 🔮 [Shindan.me](https://shindan-me.com) — 「やってみたくなる」診断コンテンツに特化した診断ツールサイト
 - 💡 IdeaFork — エンジニアのためのアイデア共有プラットフォーム
 - 📈 [Code to Rich](https://code-to-rich.com) — WordPressアフィリエイトメディア運営
 
